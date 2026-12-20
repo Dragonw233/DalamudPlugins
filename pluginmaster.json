@@ -263,8 +263,9 @@
     "Name": "卫月插件高级管理器",
     "Punchline": "集中管理卫月插件和第三方仓库。",
     "Description": "输入 /xlrepos 搜索、安装和批量更新插件，管理第三方仓库，翻译插件简介。",
+    "Changelog": "新增插件分组与批量启停方案、配置备份与恢复、DTR 栏设置和本地开发插件管理。",
     "InternalName": "DalamudRepoBrowserCN",
-    "AssemblyVersion": "4.0.1.1",
+    "AssemblyVersion": "4.0.1.2",
     "RepoUrl": "https://github.com/Dragonw233/DalamudPlugins/tree/main/plugins/DalamudRepoBrowserCN",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -276,6 +277,6 @@
     "DownloadLinkTesting": "https://github.com/Dragonw233/DalamudPlugins/raw/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Dragonw233/DalamudPlugins/raw/main/plugins/DalamudRepoBrowserCN/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797781497"
+    "LastUpdate": "1797785131"
   }
 ]
